@@ -1,6 +1,6 @@
 %define name	httptunnel
 %define version	3.3
-%define release	17
+%define release	18
 
 Name:		%{name}
 Version:	%{version}
